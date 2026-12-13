@@ -1,10 +1,9 @@
 # Catálogo de Animes
 
-Aplicação acadêmica com frontend React + TypeScript e API Java + Spring Boot.
-O sistema não terá autenticação nem entidade de usuário: favoritos e
-acompanhamentos serão persistidos para o único usuário da aplicação.
+Aplicação com frontend React + TypeScript e API Java + Spring Boot.
 
-## Requisitos
+
+## Tecnologias
 
 - Java 21 ou superior
 - Maven 3.8+
@@ -29,7 +28,7 @@ mvn spring-boot:run
 
 O backend inicia em `http://localhost:8080`.
 
-## Endpoints da Etapa 2
+## Endpoints da api
 
 - `GET /api/animes`
 - `GET /api/animes/{id}`
@@ -44,9 +43,6 @@ O backend inicia em `http://localhost:8080`.
 - `POST /api/genres`
 - `PUT /api/genres/{id}`
 - `DELETE /api/genres/{id}`
-
-## Endpoints da Etapa 3
-
 - `GET /api/favorites`
 - `GET /api/animes/{animeId}/favorite`
 - `POST /api/animes/{animeId}/favorite`
@@ -58,7 +54,7 @@ O backend inicia em `http://localhost:8080`.
 - `PUT /api/tracking/anime/{animeId}`
 - `DELETE /api/tracking/anime/{animeId}`
 
-## Pesquisa combinada da Etapa 4
+## Pesquisa combinada da api
 
 `GET /api/animes` aceita os parâmetros opcionais:
 
